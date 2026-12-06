@@ -1,11 +1,19 @@
 [
   {
+    "number": "31",
+    "date": "2026-12-07",
+    "dateDisplay": "7 December 2026",
+    "filename": "the-monday-economics-issue-31-07-december-2026.html",
+    "thumbnail": "issue-31.png",
+    "latest": true
+  },
+  {
     "number": "30",
     "date": "2026-11-30",
     "dateDisplay": "30 November 2026",
     "filename": "the-monday-economics-issue-30-30-november-2026.html",
     "thumbnail": "issue-30.png",
-    "latest": true
+    "latest": false
   },
   {
     "number": "29",
